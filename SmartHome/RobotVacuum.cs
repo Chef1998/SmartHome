@@ -26,8 +26,6 @@ namespace SmartHome {
         public override double GetDailyEnergyUsage() {
             return _energyPrice;
         }
-        public void PrintCleaningEnergy() {
-            Console.WriteLine($"{Brand} vacuum uses {_energyPrice} kWh per day.");
-        }
+
     }
 }

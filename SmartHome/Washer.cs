@@ -28,8 +28,6 @@ namespace SmartHome {
         public override double GetDailyEnergyUsage() {
             return _energyPrice;
         }
-        public void PrintWashEnergy() {
-            Console.WriteLine($"{Brand} Washer uses {_energyPrice} kWh per day.");
-        }
+
     }
 }
