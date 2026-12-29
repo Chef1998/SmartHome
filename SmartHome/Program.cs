@@ -6,16 +6,11 @@ namespace SmartHome {
         static void Main() {
             List<object> devices = new List<object>();
             // Skapa en av varje apparat och lägg dem i devices.
-            devices.Add(new Washer("LG", "A", 8));
-            devices.Add(new Refrigerator("Samsung", 4));
-            devices.Add(new Oven("Electrolux", 250));
-            devices.Add(new RobotVacuum("Xiaomi", 80));
-            devices.Add(new CoffeeMachine("Moccamaster", 6));
-
-            Washer testWasher = new Washer("LG", "Laundry room", 8);
-            testWasher.TurnOn();
-            Console.WriteLine(testWasher.IsOn);
-
+            devices.Add(new Washer("LG", "Laundry room", 8));
+            devices.Add(new Refrigerator("Samsung", "Kitchen", 4));
+            devices.Add(new Oven("Electrolux", "Kitchen", 250));
+            devices.Add(new RobotVacuum("Xiaomi", "Hallway", 80));
+            devices.Add(new CoffeeMachine("Moccamaster", "Kitchen", 6));
 
             RunMorningRoutine(devices);
             Console.WriteLine();

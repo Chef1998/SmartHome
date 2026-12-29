@@ -51,16 +51,16 @@ Man får ej ändra `IsOn` direkt i `Main` eftersom den är `protected` och då f
 
 **Vad gör `base(brand, room)` i konstruktorn?** Vad gör `base.TurnOn()` i startmetoden?
 
-_Mitt svar_
+Med `base` kör man konstruktorn från basklassen. Den kör `Appliance.TurnOn()`.
 
 | Test med en ny tvättmaskin | Min gissning före testet | Vad skrevs ut? | Värdet på `IsOn` efter start |
 | --- | --- | --- | --- |
-| Med `base.TurnOn()` | | | |
-| Utan `base.TurnOn()` | | | |
+| Med `base.TurnOn()` | Jag tror att vi kommer både köra subklassens och basklassens `TurnOn()` | `LG washer starts a washing program.` och `true` | `true` |
+| Utan `base.TurnOn()` | Endast subklassens `TurnOn()` kommer köras | `LG washer starts a washing program.` och `false` | `false` |
 
 **Hur förklarar du resultatet?** Vilken metod kunde du ta bort från en subklass och ändå anropa? Var fanns koden som kördes?
 
-_Mitt svar_
+Man kan ta bort `TurnOff()` eftersom den finns i basklassen (om man ej vill ha något unikt stoppmeddelande), och då är det `Appliance.TurnOff()` som kallas på.
 
 ## Del 5 – Använd en polymorf lista
 

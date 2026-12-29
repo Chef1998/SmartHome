@@ -3,25 +3,31 @@ using System.Collections.Generic;
 using System.Text;
 
 namespace SmartHome {
-    public class CoffeeMachine {
+    public class CoffeeMachine : Appliance {
         private double _energyPrice;
-        public string Brand { get; set; }
+        //public string Brand { get; set; }
         public int CupsPerBrew { get; set; }
 
-        public CoffeeMachine(string brand, int cups) {
-            Brand = brand;
+        public CoffeeMachine(string brand, string room, int cups)
+            : base(brand, room) {
+            //Brand = brand;
             CupsPerBrew = cups;
             _energyPrice = 0.3;
         }
 
-        public void TurnOn() {
-            Console.WriteLine($"{Brand} Coffee Machine starting!");
+        public override void TurnOn() {
+            base.TurnOn();
+            Console.WriteLine($"{Brand} coffe machine starts brewing.");
         }
-        public void TurnOff() {
-            Console.WriteLine($"{Brand} Coffee Machine stopping!");
+        public override void TurnOff() {
+            base.TurnOff();
+            Console.WriteLine($"{Brand} coffee machine stops brewing.");
+        }
+        public override double GetDailyEnergyUsage() {
+            return _energyPrice;
         }
         public void PrintBrewingEnergy() {
-            Console.WriteLine($"{Brand} Coffee Machine uses {_energyPrice} kWh per day.");
+            Console.WriteLine($"{Brand} coffee machine uses {_energyPrice} kWh per day.");
         }
     }
 }
