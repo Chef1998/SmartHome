@@ -11,7 +11,6 @@ namespace SmartHome {
             devices.Add(new Oven("Electrolux", "Kitchen", 250));
             devices.Add(new RobotVacuum("Xiaomi", "Hallway", 80));
             devices.Add(new CoffeeMachine("Moccamaster", "Kitchen", 6));
-
             RunMorningRoutine(devices);
             Console.WriteLine();
             ReportAllEnergy(devices);

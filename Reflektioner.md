@@ -68,22 +68,22 @@ Man kan ta bort `TurnOff()` eftersom den finns i basklassen (om man ej vill ha n
 
 **Vilken typ valde du för listan?** Vad hände när du försökte lägga till en sträng?
 
-_Mitt svar_
+Jag valde typen `Appliance`. Man kan inte konvertera en `string` till en `Appliance`.
 
 **Varför går `device.TurnOn()` att kompilera nu?** Jämför med del 2.
 
-_Mitt svar_
+Eftersom nu är `device` en `Appliance` vilket alla subklasserna också är.
 
 **Vilken kod kördes när du följde anropet?**
 
 | Objekt i loopen | Metoden jag hamnade i eller utskriften jag såg |
 | --- | --- |
-| Tvättmaskinen | |
-| Robotdammsugaren | |
+| Tvättmaskinen | Jag hamnade i `Washer` klassens `TurnOn()` metod |
+| Robotdammsugaren | Jag hamnade i `RobotVacuum` klassens `TurnOn()` metod |
 
 **Vad avgjorde vilken metod som kördes?** Vilken kod kunde du ta bort ur morgonrutinen och rapporten?
 
-_Mitt svar_
+Det som avgör är vilken subklass objektet som kallar på metoden tillhör. Man kan helt ta bort typkontrollerna och castningarna.
 
 ### Experiment med basklassen
 
