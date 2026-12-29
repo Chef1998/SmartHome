@@ -41,11 +41,11 @@ Nej jag trodde ej att det skulle räcka, kompilatorn sa att `object` ej har till
 
 **Vad hör hemma i `Appliance`?** Ge ett exempel på något som alla apparater har gemensamt och något som hör till en viss apparat.
 
-_Mitt svar_
+Alla apparater har ett `brand`. `Washer` har exempelvis en unik `property` vilket är `CapacityKg`.
 
 **Vad hände när du försökte ändra `IsOn` direkt i `Main`?** Hur kan du ändra apparatens tillstånd via dess metoder?
 
-_Mitt svar_
+Man får ej ändra `IsOn` direkt i `Main` eftersom den är `protected` och då får bara subklasserna eller klassen själv ändra på värdet.
 
 ## Del 4 – Låt apparaterna ärva från Appliance
 
