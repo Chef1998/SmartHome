@@ -14,10 +14,10 @@ namespace SmartHome {
             _energyPrice = 3.6;
         }
 
-        public void StartCooling() {
+        public void TurnOn() {
             Console.WriteLine($"{Brand} Refrigerator starting!");
         }
-        public void StopCooling() {
+        public void TurnOff() {
             Console.WriteLine($"{Brand} Refrigerator stopping!");
         }
         public void PrintCoolingEnergy() {

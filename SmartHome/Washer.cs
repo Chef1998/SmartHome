@@ -15,10 +15,10 @@ namespace SmartHome {
 
         }
 
-        public void StartWash() {
+        public void TurnOn() {
             Console.WriteLine($"{Brand} Washer starting!");
         }
-        public void StopWash() {
+        public void TurnOff() {
             Console.WriteLine($"{Brand} Washer stopping!");
         }
         public void PrintWashEnergy() {

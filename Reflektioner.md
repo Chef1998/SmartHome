@@ -13,29 +13,29 @@ Lägg `Reflektioner.md` i roten av ditt Git-repo och fyll i filen medan du arbet
 
 **Vad är skillnaden mellan `device is Washer` och `(Washer)device`?** Vad händer om du försöker casta ett kylskåp till en tvättmaskin via en variabel av typen `object`?
 
-_Mitt svar_
+Skillnaden är att `device is` kontrollerar bara typen och `(Washer)device` omvandlar till den typ som är specifierad i parantesen. Om man försöker casta till fel typ får man `InvalidCastException`.
 
 **Varför fungerar `washer.StartWash()` när `device.StartWash()` inte gör det?** Hur många tvättmaskiner finns det i exemplet? Jämför med `device is Washer washer`.
 
-_Mitt svar_
+Eftersom att `device` är av typen `object` som inte har de metoderna. En tvättmaskin finns i exemplet.
 
 **Innan du går vidare** – vilka två metoder tror du att du behöver ändra för att lägga till en kaffebryggare?
 
-_Mitt svar_
+Det behövs ändras i `RunMorningRoutine` och `ReportAllEnergy`.
 
 ## Del 2 – Lägg till en ny apparat
 
 | Vad ändrade jag? | Vad såg jag i morgonrutinen? | Vad såg jag i energirapporten? |
 | --- | --- | --- |
-| Lade bara till kaffebryggaren i listan | | |
-| Uppdaterade även morgonrutinen | | |
-| Uppdaterade även rapporten | | |
+| Lade bara till kaffebryggaren i listan | Ingen kaffebryggare | Ingen kaffebryggare |
+| Uppdaterade även morgonrutinen | Kaffebryggaren fanns | Ingen kaffebryggare |
+| Uppdaterade även rapporten | Kaffebryggaren fanns | Kaffebryggaren fanns |
 
 **Räckte det att byta namn på metoderna?** Vad trodde du? Vad sa kompilatorn om den gemensamma loopen och varför?
 
-_Mitt svar_
+Nej jag trodde ej att det skulle räcka, kompilatorn sa att `object` ej har tillgång till metoderna.
 
-- [ ] Jag har återställt den fungerande loopen och gjort en commit i Git som jag kan gå tillbaka till i del 7.
+- [ x ] Jag har återställt den fungerande loopen och gjort en commit i Git som jag kan gå tillbaka till i del 7.
 
 ## Del 3 – Refaktorera till polymorfism
 

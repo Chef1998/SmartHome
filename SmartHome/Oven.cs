@@ -14,10 +14,10 @@ namespace SmartHome {
             _energyPrice = 2.5;
         }
 
-        public void StartHeating() {
+        public void TurnOn() {
             Console.WriteLine($"{Brand} Oven starting!");
         }
-        public void StopHeating() {
+        public void TurnOff() {
             Console.WriteLine($"{Brand} Oven stopping!");
         }
         public void PrintHeatingEnergy() {

@@ -14,10 +14,10 @@ namespace SmartHome {
             _energyPrice = 0.4;
         }
 
-        public void StartCleaning() {
+        public void TurnOn() {
             Console.WriteLine($"{Brand} Vacuum starting!");
         }
-        public void StopCleaning() {
+        public void TurnOff() {
             Console.WriteLine($"{Brand} Vacuum stopping!");
         }
         public void PrintCleaningEnergy() {
